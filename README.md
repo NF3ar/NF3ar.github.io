@@ -1,1 +1,1 @@
-[NF3ar.github.io](https://github.com/NF3ar/NF3ar.github.io)
+[NF3ar.github.io](https://nf3ar.github.io)
