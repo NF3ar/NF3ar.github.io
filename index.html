@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Victor Cebuc — Software Engineer</title>
     <meta name="description" content="Victor Cebuc — Software Engineer, moving from HR and training into engineering.">
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css?v=2">
+    <script src="script.js?v=2" defer></script>
 </head>
 <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -46,9 +46,9 @@
 
                 <!-- Decorative code card (hidden from screen readers; the same facts are in About) -->
                 <figure class="code-card" aria-hidden="true">
-                    <div class="code-card__bar">
-                        <span class="code-card__dot"></span><span class="code-card__dot"></span><span class="code-card__dot"></span>
-                        <span class="code-card__file">victor.py</span>
+                    <div class="window-bar">
+                        <span class="window-bar__dot"></span><span class="window-bar__dot"></span><span class="window-bar__dot"></span>
+                        <span class="window-bar__title">victor.py</span>
                     </div>
 <pre class="code-card__body"><code><span class="tok-kw">class</span> <span class="tok-name">Victor</span>:
     past = [<span class="tok-str">"HR"</span>, <span class="tok-str">"training"</span>]
@@ -146,38 +146,20 @@
         <section id="skills" class="slide">
             <div class="slide__inner">
                 <h2 class="slide__title"><span class="slide__num">03</span> Skills</h2>
-                <div class="skill-groups">
-                    <div class="skill-group">
-                        <h3>Engineering</h3>
-                        <ul class="tags">
-                            <li>Python</li>
-                            <li>Data Science</li>
-                            <li>AI</li>
-                        </ul>
+                <!-- Skills as `git status`; edit the skill lists in script.js -->
+                <div class="terminal">
+                    <div class="window-bar" aria-hidden="true">
+                        <span class="window-bar__dot"></span><span class="window-bar__dot"></span><span class="window-bar__dot"></span>
+                        <span class="window-bar__title">~/victor — zsh</span>
                     </div>
-                    <div class="skill-group">
-                        <h3>HR &amp; People</h3>
-                        <ul class="tags">
-                            <li>HR Strategy</li>
-                            <li>Talent Acquisition</li>
-                            <li>Change Management</li>
-                            <li>HR Analytics</li>
-                            <li>Learning &amp; Development</li>
-                        </ul>
-                    </div>
-                    <div class="skill-group">
-                        <h3>Top Skills</h3>
-                        <ul class="tags">
-                            <li>Leadership</li>
-                            <li>Public Speaking</li>
-                            <li>Microsoft Office</li>
-                        </ul>
-                    </div>
-                    <div class="skill-group">
-                        <h3>Languages</h3>
-                        <ul class="tags">
-                            <li>English — Full Professional</li>
-                        </ul>
+                    <div class="terminal__body">
+                        <p class="term-line"><span class="term-prompt" aria-hidden="true">$</span> git status</p>
+                        <p class="term-muted">On branch <span class="term-branch">career/engineering</span></p>
+
+                        <!-- Skill groups are built from the lists in script.js -->
+                        <div id="skill-list"></div>
+
+                        <p class="term-line" aria-hidden="true"><span class="term-prompt">$</span> <span class="term-cursor"></span></p>
                     </div>
                 </div>
             </div>
