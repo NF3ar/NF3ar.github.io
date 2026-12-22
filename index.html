@@ -1,18 +1,234 @@
 <!DOCTYPE html>
-    <html5>
-        <header>
-            <title>My Web Page</title>
-        </header>
-        <body>
-            <h1>Welcome to My Web Page</h1>
-            <p>This is a sample web page created for demonstration purposes.</p>
-            <ul>
-                <li>Home</li>
-                <li>About</li>
-                <li>Contact</li>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Victor Cebuc — Software Engineer</title>
+    <meta name="description" content="Victor Cebuc — Software Engineer, moving from HR and training into engineering.">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Theme switch: pure CSS (checkbox + :has()), flips the current light/dark theme -->
+    <input type="checkbox" id="theme-toggle" class="visually-hidden">
+
+    <header class="site-header">
+        <nav class="nav" aria-label="Sections">
+            <a class="nav__brand" href="#intro" aria-label="Victor Cebuc, back to top">VC</a>
+            <ul class="nav__links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
-        </body>
-        <footer>
-            <p>&copy; 2024 My Web Page. All rights reserved.</p>
-        </footer>
-    </html5>
+            <label for="theme-toggle" class="theme-switch" title="Toggle light/dark theme">
+                <span class="visually-hidden">Toggle light/dark theme</span>
+            </label>
+        </nav>
+    </header>
+
+    <main id="main">
+        <!-- 1. Intro -->
+        <section id="intro" class="slide slide--intro">
+            <div class="slide__inner">
+                <div class="intro__text">
+                    <p class="eyebrow">Hello, I'm</p>
+                    <h1 class="intro__name">Victor Cebuc</h1>
+                    <p class="intro__title">Software Engineer</p>
+                    <p class="intro__pitch">Growth, refactored.</p>
+                    <p class="meta">Cluj-Napoca, Romania</p>
+                    <a class="scroll-hint" href="#about">Scroll <span aria-hidden="true">↓</span></a>
+                </div>
+
+                <!-- Decorative code card (hidden from screen readers; the same facts are in About) -->
+                <figure class="code-card" aria-hidden="true">
+                    <div class="code-card__bar">
+                        <span class="code-card__dot"></span><span class="code-card__dot"></span><span class="code-card__dot"></span>
+                        <span class="code-card__file">victor.py</span>
+                    </div>
+<pre class="code-card__body"><code><span class="tok-kw">class</span> <span class="tok-name">Victor</span>:
+    past = [<span class="tok-str">"HR"</span>, <span class="tok-str">"training"</span>]
+    now = <span class="tok-str">"Python"</span>
+    learning = [<span class="tok-str">"3D design"</span>, <span class="tok-str">"electronics"</span>]
+
+    <span class="tok-kw">def</span> <span class="tok-name">refactor</span>(self):
+        <span class="tok-comment"># growth, refactored</span>
+        <span class="tok-kw">return</span> <span class="tok-str">"engineer"</span></code></pre>
+                </figure>
+            </div>
+        </section>
+
+        <!-- 2. About -->
+        <section id="about" class="slide">
+            <div class="slide__inner">
+                <h2 class="slide__title"><span class="slide__num">01</span> About</h2>
+                <!-- Hidden for now: <p class="lead">I used to help people grow. Now I write Python, and I'm still growing.</p> -->
+                <p>A few years ago I made myself a deal: every year, pick up something I can't do yet. I learned to ride a motorcycle, and it now gets me everywhere. I tried programming, and it refused to stay a one-year project. This year it's 3D design and electronics, and yes, there's a new 3D printer involved.</p>
+                <p>Before engineering, I spent years in HR, from hiring and training to change management and analytics. It taught me that the hardest part of a problem is often understanding what people actually need.</p>
+                <p class="about__closer">I bring that to the code.</p>
+            </div>
+        </section>
+
+        <!-- 3. Experience -->
+        <section id="experience" class="slide">
+            <div class="slide__inner slide__inner--wide">
+                <h2 class="slide__title"><span class="slide__num">02</span> Experience</h2>
+                <div class="exp-columns">
+                    <div class="exp-column">
+                        <h3 class="exp-group">Work</h3>
+                        <ol class="timeline">
+                            <li>
+                                <article class="job">
+                                    <h4>evozon</h4>
+                                    <p class="job__place">Cluj-Napoca, Romania</p>
+                                    <ul class="roles">
+                                        <li><span class="role">Software Engineer</span> <span class="meta"><time datetime="2025-10">Oct 2025</time> — Present</span>
+                                            <p class="role__desc">Data Science department, working mostly with Python.</p></li>
+                                        <li><span class="role">HRBP</span> <span class="meta"><time datetime="2022-02">Feb 2022</time> — Present</span></li>
+                                        <li><span class="role">Learning and Development Specialist</span> <span class="meta"><time datetime="2022-02">Feb 2022</time> — Present</span></li>
+                                    </ul>
+                                </article>
+                            </li>
+                            <li>
+                                <article class="job">
+                                    <h4>MDPI</h4>
+                                    <p class="job__place">Cluj-Napoca, Romania</p>
+                                    <ul class="roles">
+                                        <li><span class="role">Human Resources Internal Consultant</span> <span class="meta"><time datetime="2020-12">Dec 2020</time> — <time datetime="2022-03">Mar 2022</time></span></li>
+                                        <li><span class="role">Assistant Editor</span> <span class="meta"><time datetime="2020-08">Aug 2020</time> — <time datetime="2020-12">Dec 2020</time></span></li>
+                                    </ul>
+                                </article>
+                            </li>
+                            <li>
+                                <article class="job">
+                                    <h4>Know!</h4>
+                                    <p class="job__place">Cluj-Napoca, Romania</p>
+                                    <ul class="roles">
+                                        <li><span class="role">Junior Trainer</span> <span class="meta"><time datetime="2018-09">Sep 2018</time> — <time datetime="2020-07">Jul 2020</time></span></li>
+                                        <li><span class="role">Training Assistant</span> <span class="meta"><time datetime="2017-07">Jul 2017</time> — <time datetime="2018-01">Jan 2018</time></span></li>
+                                    </ul>
+                                </article>
+                            </li>
+                        </ol>
+                    </div>
+
+                    <div class="exp-column">
+                        <h3 class="exp-group">Volunteering <span class="exp-group__note">NGOs</span></h3>
+                        <ol class="timeline">
+                            <li>
+                                <article class="job">
+                                    <h4>Alianța Națională a Organizațiilor Studențești din România (ANOSR)</h4>
+                                    <ul class="roles">
+                                        <li><span class="role">Training Facilitator</span> <span class="meta"><time datetime="2018-12">Dec 2018</time> — <time datetime="2022-03">Mar 2022</time></span></li>
+                                    </ul>
+                                </article>
+                            </li>
+                            <li>
+                                <article class="job">
+                                    <h4>Asociația Studenților Psihologi din România</h4>
+                                    <p class="job__place">Cluj, Romania</p>
+                                    <ul class="roles">
+                                        <li><span class="role">Training Coordinator</span> <span class="meta"><time datetime="2017-05">May 2017</time> — <time datetime="2018-05">May 2018</time></span></li>
+                                    </ul>
+                                </article>
+                            </li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Skills -->
+        <section id="skills" class="slide">
+            <div class="slide__inner">
+                <h2 class="slide__title"><span class="slide__num">03</span> Skills</h2>
+                <div class="skill-groups">
+                    <div class="skill-group">
+                        <h3>Engineering</h3>
+                        <ul class="tags">
+                            <li>Python</li>
+                            <li>Data Science</li>
+                            <li>AI</li>
+                        </ul>
+                    </div>
+                    <div class="skill-group">
+                        <h3>HR &amp; People</h3>
+                        <ul class="tags">
+                            <li>HR Strategy</li>
+                            <li>Talent Acquisition</li>
+                            <li>Change Management</li>
+                            <li>HR Analytics</li>
+                            <li>Learning &amp; Development</li>
+                        </ul>
+                    </div>
+                    <div class="skill-group">
+                        <h3>Top Skills</h3>
+                        <ul class="tags">
+                            <li>Leadership</li>
+                            <li>Public Speaking</li>
+                            <li>Microsoft Office</li>
+                        </ul>
+                    </div>
+                    <div class="skill-group">
+                        <h3>Languages</h3>
+                        <ul class="tags">
+                            <li>English — Full Professional</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Projects: cards are built from the list in script.js -->
+        <section id="projects" class="slide">
+            <div class="slide__inner slide__inner--wide">
+                <h2 class="slide__title"><span class="slide__num">04</span> Projects</h2>
+                <div class="cards" id="project-list"></div>
+                <p class="lead projects-empty" id="projects-empty">Coming soon. My first projects are in progress.</p>
+            </div>
+        </section>
+
+        <!-- 6. Education -->
+        <section id="education" class="slide">
+            <div class="slide__inner">
+                <h2 class="slide__title"><span class="slide__num">05</span> Education</h2>
+                <ul class="edu">
+                    <li>
+                        <h3>Master's degree, Industrial and Organizational Psychology</h3>
+                        <p>Universitatea „Babeș-Bolyai” din Cluj-Napoca</p>
+                        <p class="meta"><time datetime="2018">2018</time> — <time datetime="2020">2020</time></p>
+                    </li>
+                    <li>
+                        <h3>Bachelor's degree, Psychology</h3>
+                        <p>Universitatea „Babeș-Bolyai” din Cluj-Napoca</p>
+                        <p class="meta"><time datetime="2015">2015</time> — <time datetime="2018">2018</time></p>
+                    </li>
+                    <li>
+                        <h3>Certified Training Professional</h3>
+                        <p class="meta">Certification</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 7. Contact -->
+        <section id="contact" class="slide slide--contact">
+            <div class="slide__inner">
+                <h2 class="slide__title"><span class="slide__num">06</span> Contact</h2>
+                <p class="lead">Get in touch.</p>
+                <address class="contact-links">
+                    <a href="https://www.linkedin.com/in/victor-cebuc-a0ab9413b">linkedin.com/in/victor-cebuc-a0ab9413b</a>
+                    <a href="https://github.com/NF3ar">github.com/NF3ar</a>
+                </address>
+            </div>
+            <footer class="site-footer">
+                <p>&copy; 2026 Victor Cebuc</p>
+            </footer>
+        </section>
+    </main>
+</body>
+</html>
