@@ -87,6 +87,12 @@ const projects = [
     //     tech: ['Python', 'pandas'],
     //     link: 'https://github.com/NF3ar/project-repo',
     // },
+    {
+        title: 'big-brother',
+        description: 'A VsCode extension that lets you define and monitor your software architecture, and delegate to your agents',
+        tech: ['Typescript', 'VsCode Extension API'],
+        link: 'https://github.com/NF3ar/big_brother',
+    }
 ];
 
 function createProjectCard(project) {
